@@ -4,7 +4,12 @@ A personal portfolio for my Operating Systems Lab at Muhammad Ali Jinnah Univers
 
 ## Explore
 
-Open **index.html** in a modern browser. The sunset switches to moonlight and the clock follows Karachi time. **Sound off** starts an original synthesized instrumental with a volume slider. Choose **Light & form** under **Work** and move over the sculpture to change its angle. The play button enables motion if your device requests reduced motion. Press Escape to close a project.
+Open **index.html** in a modern browser. The clock follows Karachi time. Press Escape to close a project or game.
+
+- **Sunset and moonlight** — Click the sky for a shooting star or the water for ripples. The play button enables motion if your device requests reduced motion.
+- **Sound off** — Click the waveform to start an original synthesized instrumental, with a volume slider and musical cues for interactions.
+- **The green tide** — Open the sculpture in Work. Drag to rotate it, then tap or press Enter on the sculpture to send a wave through the folds.
+- **Lantern Run** — Collect at least 12 lanterns and survive 40 seconds. Line up the hull of the sailboat with the lanterns and steer around the red lights. Tap or drag on the water, or steer with Up and Down or W and S. Press P to pause or resume. Up to 26 lanterns can be collected. Your best score stays in your browser when local storage is available.
 
 ## Run on Ubuntu with Docker
 
@@ -26,8 +31,8 @@ Push the files with index.html at the repository root. Under Settings → Pages,
 
 - **index.html** contains the portfolio, links and project dialog.
 - **style.css** handles typography, responsive layouts and reduced motion.
-- **landscape.js** draws the mountains, water, boat and birds on two canvas layers.
-- **gallery.js** draws the project illustrations and controls the project viewer.
+- **landscape.js** draws the coast, lighthouse, shooting stars and ripples on canvas layers.
+- **gallery.js** draws the illustrations and runs the project viewer and Lantern Run. The game caches the background, updates the positions of moving objects and checks collisions against the hull.
 - **studio.js** renders the interwoven 3D surface using triangle rasterization and a depth buffer. It also synthesizes the music using Web Audio.
 
 The project illustrations are interpretations of student work. The site was built with AI assistance for design, code and writing. It uses system fonts and local JavaScript, with no external media, trackers, build tools or API keys.

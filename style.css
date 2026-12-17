@@ -102,3 +102,76 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:390px){.controls #scene span{display:none}nav{gap:13px}.center p{max-width:82%}.links{gap:17px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+/* A small invitation to play, on the same horizon as the scene control. */
+.launch{display:inline-flex;align-items:center;gap:9px;letter-spacing:.01em;font-size:14px;white-space:nowrap}
+.launch svg{width:24px;height:24px;color:var(--accent);transition:transform .35s}
+.launch:hover svg{transform:rotate(-12deg) translateY(-3px)}
+.horizon .launch{position:absolute;left:50%;transform:translateX(-50%);padding:12px}
+.badge{position:absolute;left:5%;bottom:7%;display:flex;align-items:center;gap:10px;padding:9px 17px;border-radius:40px;background:#fdf5df;color:#111426;font-weight:600;font-size:14px}
+.badge:before{content:'';border-left:9px solid;border-top:6px solid transparent;border-bottom:6px solid transparent}
+#voyage{width:min(96vw,1120px);max-width:none;height:min(90dvh,730px);max-height:none;border:1px solid #ffffff43;background:#141629;color:#fff8eb;overflow:hidden;isolation:isolate;box-shadow:0 20px 90px #0008}
+#channel{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:none;cursor:crosshair}
+.deck,#helm{position:absolute;display:flex;align-items:center;left:0;width:100%;font-family:'Courier New',monospace}
+.deck{top:0;padding:16px 22px;gap:24px;font-size:16px;text-shadow:0 2px 6px #080914;background:linear-gradient(#100e25ab,transparent);z-index:3}
+#hearts{color:#ff9479;letter-spacing:.17em;font:20px Arial,sans-serif}
+#lights:before{content:'✦';color:#ffe493;margin-right:9px}
+#remaining{margin-right:auto}
+.deck button{width:40px;height:40px;background:#100e2266;border:1px solid #ffffff69;border-radius:50%;text-align:center;font-size:20px}
+#helm{bottom:0;justify-content:center;padding:9px;font-size:12px;letter-spacing:.04em;pointer-events:none;text-shadow:0 1px 5px black}
+#brief{position:absolute;inset:0;background:linear-gradient(90deg,#0a1026eb,#10182e6e 55%,#180f2421);padding:7%;display:flex;flex-direction:column;justify-content:center;align-items:start}
+#brief[hidden]{display:none}
+#brief h2{margin:12px 0;font-size:clamp(54px,7vw,100px)}
+#brief em{color:#ffc4a0}
+#brief p{max-width:340px;font-size:17px;text-shadow:0 1px 5px #17101a}
+#record{color:#ffcf93}
+#sail{border-radius:50px;padding:13px 34px;background:#fff4d9;color:#0f1424;font-size:16px;font-weight:600;margin-top:26px}
+#sail:hover{background:#ffbf90}
+@media(max-width:760px){
+ .horizon .launch{left:auto;right:0;transform:none;bottom:65px;font-size:13px;padding:6px 10px;background:#101118ab;border-radius:36px;border:1px solid #ffffff40}
+ .launch svg{width:19px;height:19px}
+ #voyage{width:100%;height:100dvh;border:none;border-radius:0}
+ .deck{padding:14px;gap:12px;font-size:14px}
+ .deck button{width:36px;height:36px}#hearts{font-size:17px;letter-spacing:.05em}
+ #helm{font-size:10px;letter-spacing:0}
+ #brief{background:linear-gradient(0deg,#090f26ea,#0c142f60 70%,transparent)}
+}
+@media(max-height:500px){#voyage{width:100%;height:100dvh;border:none;border-radius:0}#brief h2{font-size:43px;margin:4px 0}#brief p{font-size:14px}#sail{margin-top:10px;padding:9px 22px}.deck{padding:7px 15px}#record{display:none}}
+footer.section{position:relative;isolation:isolate;background:#0e1012;overflow:hidden}
+#harbour{display:block;width:100%;height:100%;position:absolute;inset:0;z-index:-2}
+footer:before{content:"";position:absolute;right:calc(100% - var(--bx));top:calc(var(--by) - 8%);width:45%;height:16%;clip-path:polygon(0 0,100% 48%,100% 52%,0 100%);background:linear-gradient(90deg,transparent,#ffd57908,#ffdc8259);z-index:-1;transform-origin:right center;animation:beacon 8s ease-in-out infinite alternate}
+@keyframes beacon{0%{transform:rotate(-9deg);opacity:.5}60%{opacity:1}100%{transform:rotate(8deg);opacity:.8}}
+.contacts a{text-shadow:0 1px 7px #171217}
+.credit{color:#ded9d3}
+.paper{width:min(95%,360px);height:auto;margin-top:30px}
+.origami{animation:rock 4s ease-in-out infinite alternate;transform-origin:145px 132px}
+@keyframes rock{from{transform:rotate(-4deg) translateY(-6px)}to{transform:rotate(4deg) translateY(4px)}}
+.paused .origami,.paused footer:before,.paused .wave i{animation-play-state:paused}
+#tag{margin-right:10px}
+#close{flex-shrink:0}
+@media(max-width:760px){
+ .about-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+ .about-heading .paper{width:30%;margin:0 -4% 0 0}
+ .about-heading h2{margin:0}
+ .credit{margin-top:125px}
+ footer h2{font-size:clamp(68px,19vw,105px)}
+ .contacts a{font-size:clamp(15px,4.4vw,18px)}
+}
+.silver,.sculpture{background:radial-gradient(ellipse at 50% 45%,#0b5243,#062623 48%,#091519 87%)}
+.silver canvas{width:70%}
+#story #form{width:min(100%,405px,47svh);touch-action:none;cursor:grab;filter:none}
+#story #form:active{cursor:grabbing}
+.sculpture .inside{padding-block:25px}
+.sculpture h2{margin-block:8px;font-size:clamp(32px,4vw,48px)}
+.sculpture #story p:first-of-type{color:#c9ffdf}
+.sculpture #story p{font-size:16px}
+.sculpture #next{margin-top:8px}
+#story .launch{font-size:17px;color:var(--accent);display:block;margin:22px 0}
+@media(max-width:760px){
+ .horizon .launch{left:0;right:auto;bottom:64px}
+ .github{text-shadow:0 1px 6px #141420}
+ .center{padding-top:clamp(30px,6svh,70px)}
+ #helm{font-size:0}
+ #helm:after{content:'Tap or drag on the water to steer';font-size:11px}
+}
+@media(max-width:355px){.center p{max-width:100%}.links{margin-top:19px}}
+
