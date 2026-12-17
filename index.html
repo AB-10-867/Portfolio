@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101214">
+<meta name="description" content="Muhammad Abubakar Hussain, a computer science student from Karachi exploring C# applications, game design, 3D rendering and digital logic.">
+<title>Muhammad Abubakar Hussain — Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23101214'/%3E%3Cpath d='M5 29L17 7L29 29H23L17 17L11 29Z' fill='white'/%3E%3Ccircle cx='32' cy='26' r='3' fill='coral'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="landscape.js"></script>
+<script defer src="gallery.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to work</a>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="logo" viewBox="0 0 68 36"><path d="M3 32 18 4l15 28M10 23h16M35 4v28m17-28v28M35 18h17" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round"/><circle cx="62" cy="29" r="3.15" fill="var(--accent)"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" aria-labelledby="name">
+<div class="cinema" aria-hidden="true"><canvas id="sea"></canvas><canvas id="life"></canvas></div>
+<header class="shell"><a href="#top" aria-label="Abubakar Hussain home"><svg class="logo"><use href="#logo"/></svg></a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="music"><button id="sound" aria-label="Play music" aria-pressed="false" title="Play After Hours"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="track">Sound off</span></button><label hidden id="volume">Volume <input type="range" min="0" max="100" value="40" aria-label="Music volume"></label></div></header>
+<div class="shell center">
+<div class="kicker"><span></span> Computer science student</div>
+<h1 id="name">Muhammad<br>Abubakar<br><em>Hussain</em><b>.</b></h1>
+<p>I build software for everyday tasks and explore<br class="wide"> 3D graphics, games and digital hardware.</p>
+<div class="links"><a class="cta" href="#work">Explore work <svg><use href="#down"/></svg></a><a class="github" href="https://github.com/AB-10-867">GitHub <svg><use href="#arrow"/></svg></a></div>
+</div>
+<div class="shell horizon">
+<div class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5q8 3 16 0M4 17.5q8-3 16 0"/></svg> Karachi, PK <span></span><time id="clock">UTC+5</time></div>
+<div class="controls"><button id="scene" aria-label="Switch to moonlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19.9 15a9 9 0 0 1-11-11A9 9 0 1 0 19.9 15Z"/></svg><span>Moonlight</span></button><button id="motion" aria-label="Pause motion" title="Pause motion">Ⅱ</button></div></div>
+</section>
+<section id="work" class="shell section">
+<div class="heading"><h2>Selected <em>work</em></h2><span class="micro">01 — 04</span></div>
+<div class="grid">
+<button class="piece" data-id="0"><span class="poster"><canvas width="960" height="680" id="pos"></canvas></span><span class="caption"><strong>Desktop software</strong><small>C# &nbsp; / &nbsp; Five management systems</small><svg><use href="#arrow"/></svg></span></button>
+<button class="piece" data-id="1"><span class="poster silver"><canvas id="form" width="540" height="540"></canvas></span><span class="caption"><strong>Light &amp; form</strong><small>3D rendering &nbsp; / &nbsp; Materials</small><svg><use href="#arrow"/></svg></span></button>
+<button class="piece" data-id="2"><span class="poster"><canvas width="960" height="680" id="game"></canvas></span><span class="caption"><strong>Game prototypes</strong><small>Game design &nbsp; / &nbsp; Motion</small><svg><use href="#arrow"/></svg></span></button>
+<button class="piece" data-id="3"><span class="poster"><canvas width="960" height="680" id="chip"></canvas></span><span class="caption"><strong>8-bit computer</strong><small>Multisim &nbsp; / &nbsp; Digital logic</small><svg><use href="#arrow"/></svg></span></button>
+</div>
+</section>
+<section class="shell section about" id="about"><h2>About <em>me</em></h2><div>
+<p class="statement">I’m Abubakar, a fifth-semester BS Computer Science student at Muhammad Ali Jinnah University in Karachi.</p>
+<p>My first instinct when I open an app is to figure out how it works. That curiosity has taken me from designing checkout screens in C# to wiring an 8-bit computer in Multisim.</p>
+<p>One milestone I’m proud of is building five desktop systems. Going from a restaurant order to a pharmacy batch taught me how much the same interface has to change for the person using it.</p>
+<dl><div><dt>Software</dt><dd>C# · Desktop UI · HTML · CSS · JavaScript</dd></div><div><dt>Systems</dt><dd>Linux · Docker · Git · Multisim</dd></div><div><dt>Creative</dt><dd>3D rendering · Games · Interaction design</dd></div></dl>
+</div></section>
+<footer class="section" id="contact"><div class="shell"><div class="kicker"><span></span> Contact</div>
+<h2>Let’s <em>talk</em><b>.</b></h2>
+<div class="contacts"><a href="https://github.com/AB-10-867">GitHub <svg><use href="#arrow"/></svg></a>
+<a href="mailto:mabubakar10867@gmail.com">mabubakar10867@gmail.com <svg><use href="#arrow"/></svg></a>
+<a href="tel:+923193475184">+92 319 3475184 <svg><use href="#arrow"/></svg></a></div>
+<div class="credit"><span>© Muhammad Abubakar Hussain</span><a href="#top">Back to top ↑</a></div></div></footer>
+</main>
+<dialog aria-labelledby="project-name"><div class="inside"><div class="bar"><span id="tag" class="micro"></span><button aria-label="Close project" id="close">×</button></div><h2 id="project-name"></h2><div id="story"></div><button id="next">Next project <svg><use href="#arrow"/></svg></button></div></dialog>
+</body></html>
